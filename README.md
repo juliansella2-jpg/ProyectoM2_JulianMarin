@@ -33,7 +33,7 @@ Flujo de Datos End-to-End
   ├── Tabla de Hechos: fact_deliveries (granularidad por entrega completada)
   ├── Dimensiones: dim_date, dim_time, dim_customer, dim_driver (SCD T2), dim_vehicle (SCD T2), dim_route
   ├── Resumen y Auditoría: daily_totals (KPIs consolidados por lote) y staging_daily_load (VARIANT)
-  └── Gobernanza y Seguridad: Time Travel (30 días), Secure Views (v_sales_deliveries, v_operations_deliveries) y Roles RBAC
+  └── 
           │
           ┼── Paralelo: Operación en Tiempo Real y Respaldo Cloud (AWS - us-east-1)
           ▼
